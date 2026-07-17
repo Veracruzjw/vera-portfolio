@@ -45,8 +45,8 @@ export const projects = [
     category: "Personal Brand",
     image: portfoliopage,
     tech: ["React", "Tailwind", "TypeScript", "Framer Motion"],
-    live: "#",
-    github: "#",
+    live: "https://vera-portfolio-phi.vercel.app/",
+    github: "https://github.com/Veracruzjw/vera-portfolio",
   },
   {
     id: 5,
